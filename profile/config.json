@@ -1,0 +1,93 @@
+{
+  "username": "kerlosdev",
+  "name": "kerlos",
+  "role": "Full stack developer who builds cinematic portfolio sites.",
+  "location": "Minya, Egypt",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "left": 28, "top": 14, "width": 152, "height": 152 },
+    "outline": [[54,163],[73,157],[74,129],[68,119],[65,99],[64,88],[56,83],[51,67],[55,50],[65,37],[81,29],[99,25],[113,25],[128,31],[141,41],[150,56],[150,72],[145,92],[151,95],[152,105],[148,116],[140,120],[135,120],[134,150],[144,158],[156,166],[54,166]]
+  },
+  "about": [
+    {
+      "type": "build",
+      "date": "current",
+      "message": "Currently building and maintaining scalable educational platforms, ERP systems, and student-focused applications, serving thousands of users."
+    },
+    {
+      "type": "learn",
+      "date": "current",
+      "message": "Exploring web application security, Red Team fundamentals, secure authentication, clean architecture, and scalable backend development."
+    },
+    {
+      "type": "ship",
+      "date": "to-date",
+      "message": "Built educational platforms serving 5,000+ students and generating 4,000,000+ EGP in revenue. Developed Quizatak, reaching 9,000+ active users, and published two mobile applications on Google Play."
+    },
+    {
+      "type": "started",
+      "date": "Oct 2024",
+      "message": "Started my Computer Science journey at Minia National University in 2024 and began developing real-world freelance projects in October 2024."
+    }
+  ],
+  "stack": [
+    ["Next.js", "nextdotjs"], ["React.js", "react"], ["React Native", "react"], ["Expo", "expo"],
+    ["Laravel", "laravel"], ["Node.js", "nodedotjs"], ["Express.js", "express"], ["JavaScript", "javascript"],
+    ["Tailwind CSS", "tailwindcss"], ["PostgreSQL", "postgresql"], ["MySQL", "mysql"], ["MongoDB", "mongodb"],
+    ["Prisma ORM", "prisma"], ["Git", "git"], ["GitHub", "github"], ["Docker", "docker"]
+  ],
+  "projects": [
+    {
+      "name": "Hossam Mira",
+      "title": "Educational Platform – Hossam Mira",
+      "url": "https://www.hossammirah.com/",
+      "description": "A full-featured Learning Management System with online courses, payment integration, student dashboards, and progress tracking, serving 20,000+ students.",
+      "language": "JavaScript",
+      "tags": ["LMS", "Payments", "Next.js"],
+      "icon": "book"
+    },
+    {
+      "name": "Quizatak",
+      "title": "Quizatak – High School Exam Platform",
+      "url": "https://quizatk.vercel.app/",
+      "description": "An online examination platform for high school students, featuring interactive quizzes and assessment tools, reaching 9,000+ active users.",
+      "language": "JavaScript",
+      "tags": ["Exams", "Next.js", "GraphQL"],
+      "icon": "check"
+    },
+    {
+      "name": "One New Thing",
+      "title": "One New Thing – Mobile App",
+      "url": "https://www.kerlos.me/projects/one-new-thing",
+      "description": "A daily challenge-based learning application designed to help users acquire one new skill every day, featuring state management, push notifications, and API integration.",
+      "language": "JavaScript",
+      "tags": ["React Native", "Expo"],
+      "icon": "bulb"
+    },
+    {
+      "name": "mnuBooking",
+      "title": "mnuBooking – University Booking",
+      "url": "https://github.com/kerlosdev/mnuBooking",
+      "description": "Students at Minia National University choose their faculty and book a date to submit their enrollment documents.",
+      "language": "JavaScript",
+      "tags": ["Next.js", "Booking"],
+      "icon": "calendar"
+    }
+  ],
+  "links": [
+    { "name": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/Kerlos_hany/" },
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/kerlosdev" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/kerlosdev/" },
+    { "name": "Email", "icon": "gmail", "url": "mailto:kerlos4tech@gmail.com" }
+  ],
+  "themes": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
