@@ -11,17 +11,17 @@
   "about": [
     {
       "type": "build",
-      "date": "Present",
+      "date": "current",
       "message": "Currently building and maintaining scalable educational platforms, ERP systems, and student-focused applications, serving thousands of users."
     },
     {
       "type": "learn",
-      "date": "Ongoing",
+      "date": "current",
       "message": "Exploring web application security, Red Team fundamentals, secure authentication, clean architecture, and scalable backend development."
     },
     {
       "type": "ship",
-      "date": "To date",
+      "date": "to-date",
       "message": "Built educational platforms serving 5,000+ students and generating 4,000,000+ EGP in revenue. Developed Quizatak, reaching 9,000+ active users, and published two mobile applications on Google Play."
     },
     {
