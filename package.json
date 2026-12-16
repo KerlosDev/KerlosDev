@@ -7,6 +7,9 @@
     "fetch": "node profile/fetch.mjs",
     "render": "node profile/render.mjs",
     "check": "node profile/check.mjs",
+    "refresh": "node profile/refresh.mjs",
+    "schedule": "powershell.exe -NoProfile -File profile/schedule.ps1",
+    "unschedule": "powershell.exe -NoProfile -File profile/schedule.ps1 -Remove",
     "preview": "node profile/preview.mjs"
   },
   "dependencies": {

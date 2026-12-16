@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/stats-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Public GitHub activity: 3 commits, 1 PRs and 0 issues in the past year. 1 stars on 10 public repos."></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/stats-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Public GitHub activity: 8 commits, 1 PR and 0 issues in the past year. 1 star on 10 public repos."></picture>
 <picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/languages-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 59%, CSS 19%, Dart 10%, HTML 5%, CMake 4%, Other 3%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/streak-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1,688 contributions from 2025-12-17 to 2026-12-16. Current streak: 2 days. Longest: 10 days."></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg#still"><source media="(prefers-reduced-motion: reduce)" srcset="profile/cards/streak-light.svg#still"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="1,693 contributions from 2025-12-17 to 2026-12-16. Current streak: 2 days. Longest: 10 days."></picture>
 </p>
 
 <p align="center">

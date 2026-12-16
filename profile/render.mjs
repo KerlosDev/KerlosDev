@@ -8,6 +8,7 @@ import { escape, heading, svg, wrap } from './svg.mjs';
 
 const [photo, data] = await Promise.all([readPhoto(config.photo), loadData(config.username)]);
 const sample = data.sample ? 'Sample data: ' : '';
+const count = (value, label) => `${number(value)} ${label}${value === 1 ? '' : 's'}`;
 const { current, longest } = streaks(data.days);
 const projectHeight = 183 + Math.max(...config.projects.map(p => wrap(p.description, 558, 21).length))*31;
 const cards = new URL('cards/', import.meta.url);
@@ -22,7 +23,7 @@ function layout(c) {
     [{ id: 'stack', ...stack(c, config.stack), alt: 'Tech stack: ' + config.stack.map(t => t[0]).join(', ') }],
     [
       { id: 'stats', height: 412, body: stats(c, data),
-        alt: `${sample}Public GitHub activity: ${number(data.commits)} commits, ${number(data.prs)} PRs and ${number(data.issues)} issues in the past year. ${number(data.stars)} stars on ${number(data.repos)} public repos.` },
+        alt: `${sample}Public GitHub activity: ${count(data.commits, 'commit')}, ${count(data.prs, 'PR')} and ${count(data.issues, 'issue')} in the past year. ${count(data.stars, 'star')} on ${count(data.repos, 'public repo')}.` },
       { id: 'languages', height: 412, body: languages(c, data),
         alt: `${sample}Languages: ` + (percentages(data.languages).map(p => `${p.name} ${p.count}%`).join(', ') || 'no language data') }
     ],
