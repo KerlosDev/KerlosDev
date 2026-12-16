@@ -23,7 +23,7 @@
     {
       "type": "ship",
       "date": "to-date",
-      "message": "Built educational platforms serving 5,000+ students and generating 4,000,000+ EGP in revenue. Developed Quizatak, reaching 9,000+ active users, and published two mobile applications on Google Play."
+      "message": "Built educational platforms serving 5,000+ students and generating 4,000,000+ EGP in revenue. Published two apps on Google Play, including Nzmtahlk, a study planner with 10,000+ downloads."
     },
     {
       "type": "started",
@@ -48,13 +48,13 @@
       "icon": "book"
     },
     {
-      "name": "Quizatak",
-      "title": "Quizatak – High School Exam Platform",
-      "url": "https://quizatk.vercel.app/",
-      "description": "An online examination platform for high school students, featuring interactive quizzes and assessment tools, reaching 9,000+ active users.",
+      "name": "Shahad Hany",
+      "title": "Shahad Hany – Chemistry Learning Platform",
+      "url": "https://www.shahadhany.online/",
+      "description": "A chemistry platform with video lessons, practice exams and progress tracking for high school and university students.",
       "language": "JavaScript",
-      "tags": ["Exams", "Next.js", "GraphQL"],
-      "icon": "check"
+      "tags": ["LMS", "Next.js", "MongoDB"],
+      "icon": "flask"
     },
     {
       "name": "One New Thing",
@@ -66,12 +66,12 @@
       "icon": "bulb"
     },
     {
-      "name": "mnuBooking",
-      "title": "mnuBooking – University Booking",
-      "url": "https://github.com/kerlosdev/mnuBooking",
-      "description": "Students at Minia National University choose their faculty and book a date to submit their enrollment documents.",
+      "name": "Nzmtahlk",
+      "title": "Nzmtahlk – Study Planner",
+      "url": "https://play.google.com/store/apps/details?id=com.starmedia.nzmtahlk",
+      "description": "A study planner that turns lessons into a weekly schedule, sends daily reminders and automatically reschedules missed lessons.",
       "language": "JavaScript",
-      "tags": ["Next.js", "Booking"],
+      "tags": ["React Native", "Expo"],
       "icon": "calendar"
     }
   ],
