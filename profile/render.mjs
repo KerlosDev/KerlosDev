@@ -1,4 +1,5 @@
-import { mkdir, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { mkdir, readdir, unlink, writeFile } from 'node:fs/promises';
 import config from './config.json' with { type: 'json' };
 import { header, readPhoto } from './header.mjs';
 import { about, footer, link, project, stack } from './cards.mjs';
@@ -14,11 +15,17 @@ const projectHeight = 183 + Math.max(...config.projects.map(p => wrap(p.descript
 const cards = new URL('cards/', import.meta.url);
 await mkdir(cards, { recursive: true });
 
+// Give each revision a distinct image path, even when a project keeps its slot.
+function versioned(id, details) {
+  const hash = createHash('sha256').update(JSON.stringify(details)).digest('hex').slice(0, 12);
+  return `${id}-${hash}`;
+}
+
 function layout(c) {
   return [
     [{ id: 'header', height: 420, body: header(c, config, photo),
       alt: `${config.name} — ${config.role} ${config.location}` }],
-    [{ id: 'about', ...about(c, config.about),
+    [{ id: versioned('about', config.about), ...about(c, config.about),
       alt: config.about.map(a => `${a.type}: ${a.message}`).join(' ') }],
     [{ id: 'stack', ...stack(c, config.stack), alt: 'Tech stack: ' + config.stack.map(t => t[0]).join(', ') }],
     [
@@ -31,7 +38,7 @@ function layout(c) {
       alt: `${sample}${number(data.total)} contributions from ${data.days[0].date} to ${data.days.at(-1).date}. Current streak: ${current.length} days. Longest: ${longest.length} days.` }],
     [{ id: 'projects', height: 100, body: heading(c, 1280, 'folder', 'selected projects'), alt: 'Selected projects' }],
     ...[0,2].map(start => config.projects.slice(start, start+2).map((p, j) => ({
-      id: `project-${start+j+1}`, height: projectHeight, body: project(c, p, start+j, projectHeight),
+      id: versioned(`project-${start+j+1}`, p), height: projectHeight, body: project(c, p, start+j, projectHeight),
       alt: `${p.title}: ${p.description} ${p.language} · ${p.tags.join(' · ')}`, url: p.url
     }))),
     config.links.map(l => ({
@@ -51,6 +58,7 @@ function picture({ id, alt, url }, percent) {
 }
 
 const sizes = { 1: [1280, 100], 2: [630, 49], 4: [300, 23] };
+const generated = new Set();
 for (const [mode, theme] of Object.entries(config.themes)) {
   const dark = mode === 'dark';
   const c = { ...theme, dark, accent: theme.squares[dark ? 4 : 3] };
@@ -58,7 +66,9 @@ for (const [mode, theme] of Object.entries(config.themes)) {
   for (const row of rows) {
     const [width] = sizes[row.length];
     for (const { id, height, body, alt } of row) {
-      await writeFile(new URL(`${id}-${mode}.svg`, cards), await svg(c, width, height, body, alt));
+      const file = `${id}-${mode}.svg`;
+      await writeFile(new URL(file, cards), await svg(c, width, height, body, alt));
+      generated.add(file);
     }
   }
   if (!dark) {
@@ -68,4 +78,10 @@ for (const [mode, theme] of Object.entries(config.themes)) {
     await writeFile(new URL('../README.md', import.meta.url), readme + '\n');
   }
   console.log(`Rendered ${rows.flat().length} ${mode} cards.`);
+}
+
+for (const file of await readdir(cards)) {
+  if (/^(about|project-[1-4])(-[a-f0-9]{12})?-(dark|light)\.svg$/.test(file) && !generated.has(file)) {
+    await unlink(new URL(file, cards));
+  }
 }
