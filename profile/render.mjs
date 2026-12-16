@@ -22,7 +22,7 @@ function layout(c) {
     [{ id: 'stack', ...stack(c, config.stack), alt: 'Tech stack: ' + config.stack.map(t => t[0]).join(', ') }],
     [
       { id: 'stats', height: 412, body: stats(c, data),
-        alt: `${sample}${number(data.commits)} commits, ${number(data.prs)} PRs and ${number(data.issues)} issues in the past year. ${number(data.stars)} stars on ${number(data.repos)} public repos.` },
+        alt: `${sample}Public GitHub activity: ${number(data.commits)} commits, ${number(data.prs)} PRs and ${number(data.issues)} issues in the past year. ${number(data.stars)} stars on ${number(data.repos)} public repos.` },
       { id: 'languages', height: 412, body: languages(c, data),
         alt: `${sample}Languages: ` + (percentages(data.languages).map(p => `${p.name} ${p.count}%`).join(', ') || 'no language data') }
     ],

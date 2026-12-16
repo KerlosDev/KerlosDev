@@ -2,7 +2,7 @@ import { box, cell, group, heading, mix, range, text } from './svg.mjs';
 import { date, level, number, percentages, streaks } from './data.mjs';
 
 export function stats(c, data) {
-  let body = heading(c, 630, 'stats', 'github stats', data.sample);
+  let body = heading(c, 630, 'stats', data.sample ? 'github stats' : 'public github stats', data.sample);
   const values = [data.commits, data.prs, data.issues, data.stars, data.repos];
   const labels = ['Commits', 'PRs', 'Issues', 'Stars', 'Repos'];
   const max = Math.log1p(Math.max(1, ...values));
@@ -57,7 +57,7 @@ export function streak(c, data) {
   for (const [i, day] of days.entries()) {
     const week = Math.floor((first + i)/7);
     const x = 86 + week*15, y = 142 + ((first+i)%7)*15;
-    if ((day.date.endsWith('-01') || i === 0) && week-prevLabel >= 3 && week <= 50) {
+    if ((day.date.endsWith('-01') || (i === 0 && Number(day.date.slice(-2)) <= 10)) && week-prevLabel >= 3 && week <= 50) {
       body += text(x, 120, date(day.date, {month:'short'}), 17, c.secondary);
       prevLabel = week;
     }
